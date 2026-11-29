@@ -311,6 +311,34 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
+("1129221422","11/29/26","ذئاب القمر","25v25","""
+#QL8CV0P0|gen|1|19|0|0|0|
+#QY99LUG8Q|Masterp;)|2|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|3|18|0|0|0|
+#GV80Y9L0Y|studkiller|4|18|0|0|0|
+#RQCJR8JV|SurgeGold|5|17|0|0|0|
+#Q8JRG00PP|Dubnation|6|17|0|0|0|
+#GV088PV02|roham|7|17|0|0|0|
+#PGLV2YQC|Kizaru|8|17|0|0|0|
+#GRRYCUJP8|crimpo|9|16|0|0|0|
+#PYC8PLU8|#AgentKush007|10|16|0|0|0|
+#2PLCQ0RCL|josh|11|16|0|0|0|
+#LV29URQLP|tiger king|12|16|0|0|0|
+#2J9GYQRYC|Jac|13|16|0|0|0|
+#9QRRRQQG9|perfectguy10104|14|16|0|0|0|
+#22RQ0QRRL|FIGHTER|15|16|0|0|0|
+#QGGUGUQ98|Clasher JD|16|17|0|0|0|
+#GJ92CG9VL|Mr.Joshi|17|16|0|0|0|
+#GJ20RJ8RP|arius67'|18|16|0|0|0|
+#QR8LP8LUL|jukes\md|19|16|0|0|0|
+#Q9JVR908R|mr.allan|20|16|0|0|0|
+#8PR2Q2CJP|Ryan.|21|17|0|0|0|
+#GRGGPPQ8J|Pam from HR|22|15|0|0|0|
+#QLYP90RPV|Ste|23|15|0|0|0|
+#Y2G8CC09Q|jash|24|15|0|0|0|
+#V2CC2RRP|-13lackHawk-|25|13|0|0|0|
+""", True),
+
 ("1127200608","11/27/26","ThaWoodshed 2","25v25","""
 #QL8CV0P0|gen|1|19|2|6|3|1:3:3:18,2:3:0:18
 #QY99LUG8Q|Masterp;)|2|18|2|5|1|24:3:1:14,1:2:0:18
