@@ -313,7 +313,7 @@ WAR_END_ISO = "2026-11-30T22:14:22Z"
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
 ("1129221422","11/29/26","ذئاب القمر","25v25","""
-#QL8CV0P0|gen|1|19|0|0|0|
+#QL8CV0P0|gen|1|19|2|6|6|1:3:3:19,5:3:3:18
 #QY99LUG8Q|Masterp;)|2|18|0|0|0|
 #G0VGRUCC|SwiftyKinja|3|18|2|6|6|2:3:3:19,4:3:3:18
 #GV80Y9L0Y|studkiller|4|18|1|3|3|3:3:3:18
@@ -335,7 +335,7 @@ WAR_BLOCKS = [
 #Q9JVR908R|mr.allan|20|16|0|0|0|
 #8PR2Q2CJP|Ryan.|21|17|2|5|5|9:2:2:17,12:3:3:16
 #GRGGPPQ8J|Pam from HR|22|15|0|0|0|
-#QLYP90RPV|Ste|23|15|0|0|0|
+#QLYP90RPV|Ste|23|15|2|6|6|23:3:3:16,24:3:3:16
 #Y2G8CC09Q|jash|24|15|0|0|0|
 #V2CC2RRP|-13lackHawk-|25|13|0|0|0|
 """, True),
