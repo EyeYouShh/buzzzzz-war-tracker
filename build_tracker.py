@@ -320,6 +320,7 @@ WAR_BLOCKS = [
 #QY99LUG8Q|Masterp;)|2|18|0|0|0|
 #G0VGRUCC|SwiftyKinja|5|18|0|0|0|
 #209J8J0RL|Big Steppa|6|18|0|0|0|
+#UYLPYCPR|THÒR|7|18|0|0|0|
 #GV80Y9L0Y|studkiller|8|18|0|0|0|
 #L9JGLLYQ|Mason|9|18|0|0|0|
 #82G8C2YJ9|Slime|12|17|0|0|0|
@@ -345,7 +346,6 @@ WAR_BLOCKS = [
 #8PR2Q2CJP|Ryan.|41|17|0|0|0|
 #GRGGPPQ8J|Pam from HR|42|15|0|0|0|
 #QLYP90RPV|Ste|43|15|0|0|0|
-#V2CC2RRP|-13lackHawk-|49|13|0|0|0|
 """, True, True),
 
 ("1129221422","11/29/26","ذئاب القمر","25v25","""
