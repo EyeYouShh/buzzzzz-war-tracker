@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 11/30/26 — 49 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Americanpatriot","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","Sus Barney","SwiftyKinja","THÒR","Tupac","arius67'","crimpo","das","gen","jash","josh","jukes\md","king ruf ruf","mothgilf1","mr.allan","perfectguy10104","roham","stage5yo","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/4/26 — 48 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Americanpatriot","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","Sus Barney","SwiftyKinja","THÒR","Tupac","arius67'","crimpo","das","gen","jash","josh","jukes\md","mothgilf1","mr.allan","perfectguy10104","roham","stage5yo","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -315,7 +315,7 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
-("419172478","12/4/26","KONSEY","30v30","""
+("519180327","12/5/26","J. ALLSTARS 2","30v30","""
 #QL8CV0P0|gen|1|19|0|0|0|
 #QY99LUG8Q|Masterp;)|2|18|0|0|0|
 #G0VGRUCC|SwiftyKinja|5|18|0|0|0|
@@ -325,7 +325,6 @@ WAR_BLOCKS = [
 #L9JGLLYQ|Mason|9|18|0|0|0|
 #82G8C2YJ9|Slime|12|17|0|0|0|
 #RQCJR8JV|SurgeGold|13|17|0|0|0|
-#QCU9UVCU|king ruf ruf|14|17|0|0|0|
 #QPLCGG9CR|St.Markus|15|17|0|0|0|
 #Q8JRG00PP|Dubnation|16|17|0|0|0|
 #GV088PV02|roham|17|17|0|0|0|
@@ -335,17 +334,51 @@ WAR_BLOCKS = [
 #2PLCQ0RCL|josh|22|16|0|0|0|
 #PYC8PLU8|#AgentKush007|23|16|0|0|0|
 #YVCJC0VCQ|Marrow|24|16|0|0|0|
+#22RQ0QRRL|FIGHTER|25|16|0|0|0|
+#LV29URQLP|tiger king|26|16|0|0|0|
+#2J9GYQRYC|Jac|27|16|0|0|0|
+#YGQLQ0202|Ollie|28|16|0|0|0|
+#9QRRRQQG9|perfectguy10104|30|16|0|0|0|
+#GR8R0R2P0|MAYKY|31|16|0|0|0|
+#Q2CRG9RR9|mothgilf1|32|16|0|0|0|
+#QR8LP8LUL|jukes\md|34|16|0|0|0|
+#GJ20RJ8RP|arius67'|35|16|0|0|0|
+#GUQLGQL8J|BARSA|37|16|0|0|0|
+#GJLRURGC2|Cole|38|16|0|0|0|
+#8PR2Q2CJP|Ryan.|40|17|0|0|0|
+""", True, True),
+
+("419172478","12/4/26","KONSEY","30v30","""
+#QL8CV0P0|gen|1|19|1|3|3|1:3:3:19
+#QY99LUG8Q|Masterp;)|2|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|5|18|1|3|3|3:3:3:19
+#209J8J0RL|Big Steppa|6|18|0|0|0|
+#UYLPYCPR|THÒR|7|18|0|0|0|
+#GV80Y9L0Y|studkiller|8|18|1|3|3|8:3:3:18
+#L9JGLLYQ|Mason|9|18|1|3|3|9:3:3:18
+#82G8C2YJ9|Slime|12|17|0|0|0|
+#RQCJR8JV|SurgeGold|13|17|1|3|3|12:3:3:18
+#QPLCGG9CR|St.Markus|15|17|1|3|3|13:3:3:18
+#Q8JRG00PP|Dubnation|16|17|0|0|0|
+#GV088PV02|roham|17|17|0|0|0|
+#PGLV2YQC|Kizaru|18|17|1|3|3|16:3:3:18
+#QGGUGUQ98|Clasher JD|20|17|1|3|3|17:3:3:17
+#GRRYCUJP8|crimpo|21|16|0|0|0|
+#2PLCQ0RCL|josh|22|16|1|3|3|21:3:3:16
+#PYC8PLU8|#AgentKush007|23|16|1|3|3|19:3:3:17
+#YVCJC0VCQ|Marrow|24|16|0|0|0|
 #9QRRRQQG9|perfectguy10104|25|16|0|0|0|
 #LV29URQLP|tiger king|26|16|0|0|0|
 #YGQLQ0202|Ollie|27|16|0|0|0|
 #2J9GYQRYC|Jac|29|16|0|0|0|
 #22RQ0QRRL|FIGHTER|30|16|0|0|0|
-#Q2CRG9RR9|mothgilf1|32|16|0|0|0|
-#QR8LP8LUL|jukes\md|35|16|0|0|0|
-#GJ20RJ8RP|arius67'|37|16|0|0|0|
+#GR8R0R2P0|MAYKY|31|16|0|0|0|
+#Q2CRG9RR9|mothgilf1|32|16|1|3|3|31:3:3:16
+#QR8LP8LUL|jukes\md|35|16|1|3|3|32:3:3:16
+#GUQLGQL8J|BARSA|36|16|0|0|0|
+#GJ20RJ8RP|arius67'|37|16|1|3|3|7:3:3:18
 #GJLRURGC2|Cole|39|16|0|0|0|
-#8PR2Q2CJP|Ryan.|40|17|0|0|0|
-#GRGGPPQ8J|Pam from HR|43|15|0|0|0|
+#8PR2Q2CJP|Ryan.|40|17|1|3|3|20:3:3:17
 """, True, True),
 
 ("319160253","12/3/26","Pak Army","30v30","""
@@ -360,7 +393,7 @@ WAR_BLOCKS = [
 #RQCJR8JV|SurgeGold|13|17|1|3|3|24:3:3:16
 #QCU9UVCU|king ruf ruf|14|17|0|0|0|
 #QPLCGG9CR|St.Markus|15|17|1|3|3|15:3:3:17
-#Q8JRG00PP|Dubnation|16|17|0|0|0|
+#Q8JRG00PP|Dubnation|16|17|1|3|3|31:3:3:15
 #GV088PV02|roham|17|17|1|3|3|19:3:3:16
 #PGLV2YQC|Kizaru|18|17|1|3|3|20:3:3:16
 #QGGUGUQ98|Clasher JD|20|17|1|3|3|23:3:3:16
@@ -379,7 +412,7 @@ WAR_BLOCKS = [
 #8PR2Q2CJP|Ryan.|41|17|1|3|3|40:3:3:16
 #GRGGPPQ8J|Pam from HR|42|15|0|0|0|
 #QLYP90RPV|Ste|43|15|1|3|3|42:3:3:15
-""", True, True),
+""", False, True),
 
 ("219155192","12/2/26","PASSİONİS6109©","30v30","""
 #QL8CV0P0|gen|1|19|1|1|1|1:1:1:19
@@ -7355,6 +7388,7 @@ WAR_BLOCKS = [
 
 # ── Win/Loss/Draw results keyed by war ID ──
 RESULTS = {
+    "319160253": "W",
     "219155192": "L",
     "1129221422": "D",
     "1127200608": "D",
