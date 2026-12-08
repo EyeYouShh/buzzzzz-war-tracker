@@ -318,7 +318,7 @@ WAR_BLOCKS = [
 ("820114173","12/8/26","Baka","30v30","""
 #QL8CV0P0|gen|1|19|0|0|0|
 #QY99LUG8Q|Masterp;)|2|18|0|0|0|
-#G0VGRUCC|SwiftyKinja|5|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|5|18|1|2|2|3:2:2:19
 #209J8J0RL|Big Steppa|6|18|0|0|0|
 #UYLPYCPR|THÒR|7|18|0|0|0|
 #GV80Y9L0Y|studkiller|8|18|0|0|0|
@@ -328,8 +328,8 @@ WAR_BLOCKS = [
 #QPLCGG9CR|St.Markus|15|17|0|0|0|
 #Q8JRG00PP|Dubnation|16|17|0|0|0|
 #GV088PV02|roham|17|17|0|0|0|
-#PGLV2YQC|Kizaru|18|17|0|0|0|
-#QGGUGUQ98|Clasher JD|20|17|0|0|0|
+#PGLV2YQC|Kizaru|18|17|1|3|3|15:3:3:16
+#QGGUGUQ98|Clasher JD|20|17|1|3|3|16:3:3:16
 #PYC8PLU8|#AgentKush007|21|16|0|0|0|
 #2PLCQ0RCL|josh|22|16|0|0|0|
 #YVCJC0VCQ|Marrow|23|16|0|0|0|
@@ -390,7 +390,7 @@ WAR_BLOCKS = [
 #GV80Y9L0Y|studkiller|8|18|1|3|3|7:3:3:18
 #L9JGLLYQ|Mason|9|18|1|3|3|9:3:3:17
 #RQCJR8JV|SurgeGold|12|17|1|3|3|10:3:3:17
-#82G8C2YJ9|Slime|13|17|0|0|0|
+#82G8C2YJ9|Slime|13|17|1|3|3|11:3:3:17
 #QPLCGG9CR|St.Markus|15|17|1|3|3|12:3:3:17
 #Q8JRG00PP|Dubnation|16|17|1|3|3|13:3:3:17
 #GV088PV02|roham|17|17|1|3|3|14:3:3:17
@@ -412,7 +412,7 @@ WAR_BLOCKS = [
 #8PR2Q2CJP|Ryan.|39|17|1|3|3|31:3:3:14
 #GRRYCUJP8|crimpo|40|16|1|3|3|32:3:3:14
 #QLYP90RPV|Ste|42|15|1|3|3|35:3:3:12
-""", True, True),
+""", False, True),
 
 ("619181109","12/6/26","Flan","30v30","""
 #QL8CV0P0|gen|1|19|1|3|3|1:3:3:19
@@ -7520,6 +7520,7 @@ WAR_BLOCKS = [
 
 # ── Win/Loss/Draw results keyed by war ID ──
 RESULTS = {
+    "719402180": "W",
     "619181109": "W",
     "519180327": "W",
     "419172478": "W",
