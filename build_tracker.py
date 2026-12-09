@@ -129,7 +129,7 @@ PLAYER_TH = {
     "Clasher JD": 17,
     "#AgentKush007": 16,
     "perfectguy10104": 16,
-    "Masterp;)": 18,
+    "Masterp;)": 19,
     "slogo": 15,
     "leo": 16,
     "〘✨ʍe̸H̸яz̶a̶d:〙": 15,
@@ -317,23 +317,23 @@ WAR_END_ISO = ""
 WAR_BLOCKS = [
 ("820114173","12/8/26","Baka","30v30","""
 #QL8CV0P0|gen|1|19|1|2|2|1:2:2:19
-#QY99LUG8Q|Masterp;)|2|18|0|0|0|
+#QY99LUG8Q|Masterp;)|2|18|1|2|2|2:2:2:19
 #G0VGRUCC|SwiftyKinja|5|18|1|2|2|3:2:2:19
-#209J8J0RL|Big Steppa|6|18|0|0|0|
-#UYLPYCPR|THÒR|7|18|0|0|0|
+#209J8J0RL|Big Steppa|6|18|1|2|2|4:2:2:19
+#UYLPYCPR|THÒR|7|18|1|3|3|5:3:3:18
 #GV80Y9L0Y|studkiller|8|18|1|2|2|6:2:2:18
 #L9JGLLYQ|Mason|9|18|1|2|2|8:2:2:18
 #RQCJR8JV|SurgeGold|12|17|0|0|0|
 #82G8C2YJ9|Slime|13|17|0|0|0|
 #QPLCGG9CR|St.Markus|15|17|1|3|3|12:3:3:17
 #Q8JRG00PP|Dubnation|16|17|1|3|3|13:3:3:18
-#GV088PV02|roham|17|17|0|0|0|
+#GV088PV02|roham|17|17|1|3|3|14:3:3:16
 #PGLV2YQC|Kizaru|18|17|1|3|3|15:3:3:16
 #QGGUGUQ98|Clasher JD|20|17|1|3|3|16:3:3:16
 #PYC8PLU8|#AgentKush007|21|16|1|3|3|17:3:3:17
 #2PLCQ0RCL|josh|22|16|1|3|3|18:3:3:16
 #YVCJC0VCQ|Marrow|23|16|1|3|3|19:3:3:16
-#22RQ0QRRL|FIGHTER|25|16|0|0|0|
+#22RQ0QRRL|FIGHTER|25|16|1|3|3|20:3:3:16
 #2J9GYQRYC|Jac|26|16|0|0|0|
 #9QRRRQQG9|perfectguy10104|27|16|1|3|3|22:3:3:16
 #LV29URQLP|tiger king|28|16|0|0|0|
@@ -344,8 +344,8 @@ WAR_BLOCKS = [
 #GUQLGQL8J|BARSA|36|16|0|0|0|
 #GJLRURGC2|Cole|37|16|1|3|3|33:3:3:15
 #8PR2Q2CJP|Ryan.|39|17|0|0|0|
-#GRRYCUJP8|crimpo|40|16|0|0|0|
-#QLYP90RPV|Ste|42|15|0|0|0|
+#GRRYCUJP8|crimpo|40|16|1|3|3|36:3:3:15
+#QLYP90RPV|Ste|42|15|1|3|3|37:3:3:15
 """, True, True),
 
 ("819402473","12/8/26","Baka","30v30","""
