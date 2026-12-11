@@ -312,28 +312,28 @@ PLAYER_TAGS = {
 # War end time (ISO 8601 UTC) — set by update_tracker.py when a war is active.
 # JS uses this to display the smart-capture end time as "Next update" instead of next cron slot.
 # Cleared by update_tracker.py when war ends or no war is active.
-WAR_END_ISO = "2026-12-12T00:34:24Z"
+WAR_END_ISO = "2026-12-12T01:25:12Z"
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
 ("1211003424","12/11/26","大丈夫当如是","30v30","""
 #QL8CV0P0|gen|1|19|2|5|5|1:2:2:19,9:3:3:17
 #QY99LUG8Q|Masterp;)|2|19|0|0|0|
-#G0VGRUCC|SwiftyKinja|3|18|0|0|0|
-#209J8J0RL|Big Steppa|4|18|1|1|0|1:1:0:19
+#G0VGRUCC|SwiftyKinja|3|18|2|6|4|24:3:1:16,27:3:3:14
+#209J8J0RL|Big Steppa|4|18|2|4|3|1:1:0:19,23:3:3:16
 #L9JGLLYQ|Mason|5|18|2|6|6|3:3:3:19,2:3:3:19
 #RQCJR8JV|SurgeGold|6|17|0|0|0|
 #Q8JRG00PP|Dubnation|7|17|2|6|6|6:3:3:18,14:3:3:16
 #GV088PV02|roham|8|17|2|6|6|4:3:3:19,5:3:3:19
 #PGLV2YQC|Kizaru|9|17|0|0|0|
-#QGGUGUQ98|Clasher JD|10|17|1|3|3|10:3:3:17
-#PYC8PLU8|#AgentKush007|11|16|1|3|3|21:3:3:16
+#QGGUGUQ98|Clasher JD|10|17|2|5|3|10:3:3:17,1:2:0:19
+#PYC8PLU8|#AgentKush007|11|16|2|5|3|21:3:3:16,1:2:0:19
 #2PLCQ0RCL|josh|12|16|2|6|6|12:3:3:16,13:3:3:16
 #YVCJC0VCQ|Marrow|13|16|1|3|3|20:3:3:16
 #2J9GYQRYC|Jac|14|16|2|6|6|17:3:3:16,19:3:3:16
 #22RQ0QRRL|FIGHTER|15|16|2|4|3|22:3:3:15,1:1:0:19
 #YGQLQ0202|Ollie|16|16|0|0|0|
-#LV29URQLP|tiger king|17|16|0|0|0|
+#LV29URQLP|tiger king|17|16|2|3|3|30:3:3:14,1:0:0:19
 #9QRRRQQG9|perfectguy10104|18|16|1|3|3|18:3:3:16
 #G0CCLQ999|Sus Barney|19|16|0|0|0|
 #GR8R0R2P0|MAYKY|20|16|0|0|0|
@@ -346,7 +346,7 @@ WAR_BLOCKS = [
 #QLYP90RPV|Ste|27|15|0|0|0|
 #GRGGPPQ8J|Pam from HR|28|15|0|0|0|
 #Y2G8CC09Q|jash|29|15|2|5|5|26:3:3:16,24:2:2:16
-#V2CC2RRP|-13lackHawk-|30|13|0|0|0|
+#V2CC2RRP|-13lackHawk-|30|13|2|6|6|29:3:3:16,28:3:3:16
 """, True),
 
 ("820114173","12/8/26","Baka","30v30","""
