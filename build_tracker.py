@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/4/26 — 48 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Americanpatriot","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","Sus Barney","SwiftyKinja","THÒR","Tupac","arius67'","crimpo","das","gen","jash","josh","jukes\md","mothgilf1","mr.allan","perfectguy10104","roham","stage5yo","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/11/26 — 49 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Americanpatriot","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","Sus Barney","SwiftyKinja","THÒR","Tupac","adran","arius67'","crimpo","das","gen","jash","josh","jukes\md","mothgilf1","mr.allan","perfectguy10104","roham","stage5yo","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -170,6 +170,7 @@ PLAYER_TH = {
     "zoheir1": 16,
     "Ollie": 16,
     "Kenoe": 16,
+    "adran": 16,
 }
 # In-game order (tiebreaker within same TH — matches the order user sees in-game)
 _CS_ORDER = [
@@ -325,7 +326,7 @@ WAR_BLOCKS = [
 #RQCJR8JV|SurgeGold|6|17|1|2|0|1:2:0:19
 #Q8JRG00PP|Dubnation|7|17|2|6|6|6:3:3:18,14:3:3:16
 #GV088PV02|roham|8|17|2|6|6|4:3:3:19,5:3:3:19
-#PGLV2YQC|Kizaru|9|17|0|0|0|
+#PGLV2YQC|Kizaru|9|17|1|3|0|9:3:0:17
 #QGGUGUQ98|Clasher JD|10|17|2|5|3|10:3:3:17,1:2:0:19
 #PYC8PLU8|#AgentKush007|11|16|2|5|3|21:3:3:16,1:2:0:19
 #2PLCQ0RCL|josh|12|16|2|6|6|12:3:3:16,13:3:3:16
@@ -338,7 +339,7 @@ WAR_BLOCKS = [
 #G0CCLQ999|Sus Barney|19|16|0|0|0|
 #GR8R0R2P0|MAYKY|20|16|0|0|0|
 #GJ92CG9VL|Mr.Joshi|21|16|0|0|0|
-#GJ20RJ8RP|arius67'|22|16|0|0|0|
+#GJ20RJ8RP|arius67'|22|16|2|5|0|1:2:0:19,2:3:0:19
 #QR8LP8LUL|jukes\md|23|16|2|6|6|16:3:3:18,7:3:3:18
 #GJLRURGC2|Cole|24|16|2|6|6|15:3:3:16,11:3:3:17
 #8PR2Q2CJP|Ryan.|25|17|2|6|6|25:3:3:16,8:3:3:17
