@@ -314,32 +314,32 @@ PLAYER_TAGS = {
 # War end time (ISO 8601 UTC) — set by update_tracker.py when a war is active.
 # JS uses this to display the smart-capture end time as "Next update" instead of next cron slot.
 # Cleared by update_tracker.py when war ends or no war is active.
-WAR_END_ISO = ""
+WAR_END_ISO = "2026-12-14T03:03:44Z"
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
 ("1213030344","12/13/26","Nagora-NAGATO☘️","25v25","""
 #QL8CV0P0|gen|1|19|0|0|0|
-#209J8J0RL|Big Steppa|2|18|0|0|0|
+#209J8J0RL|Big Steppa|2|18|1|3|3|4:3:3:18
 #G0VGRUCC|SwiftyKinja|3|18|0|0|0|
-#L9JGLLYQ|Mason|4|18|0|0|0|
+#L9JGLLYQ|Mason|4|18|2|6|6|2:3:3:18,3:3:3:18
 #RQCJR8JV|SurgeGold|5|17|0|0|0|
 #Q8JRG00PP|Dubnation|6|17|0|0|0|
-#GV088PV02|roham|7|17|0|0|0|
+#GV088PV02|roham|7|17|2|6|6|1:3:3:19,7:3:3:17
 #PGLV2YQC|Kizaru|8|17|0|0|0|
 #QGGUGUQ98|Clasher JD|9|17|0|0|0|
 #8PR2Q2CJP|Ryan.|10|17|0|0|0|
 #2PLCQ0RCL|josh|11|16|0|0|0|
 #YVCJC0VCQ|Marrow|12|16|0|0|0|
 #2J9GYQRYC|Jac|13|16|0|0|0|
-#22RQ0QRRL|FIGHTER|14|16|0|0|0|
+#22RQ0QRRL|FIGHTER|14|16|1|3|3|14:3:3:17
 #LV29URQLP|tiger king|15|16|0|0|0|
 #9QRRRQQG9|perfectguy10104|16|16|0|0|0|
 #GR8R0R2P0|MAYKY|17|16|0|0|0|
 #GJ20RJ8RP|arius67'|18|16|0|0|0|
 #G228Q2J00|adran|19|16|0|0|0|
 #QR8LP8LUL|jukes\md|20|16|0|0|0|
-#GJLRURGC2|Cole|21|16|0|0|0|
+#GJLRURGC2|Cole|21|16|1|2|2|21:2:2:16
 #GRRYCUJP8|crimpo|22|17|0|0|0|
 #PYC8PLU8|#AgentKush007|23|16|0|0|0|
 #QLYP90RPV|Ste|24|15|0|0|0|
