@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/12/26 — 45 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Americanpatriot","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","adran","arius67'","crimpo","gen","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/14/26 — 44 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Americanpatriot","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","arius67'","crimpo","gen","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -318,6 +318,34 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
+("1215032250","12/15/26","•Immortal•","25v25","""
+#QL8CV0P0|gen|1|19|0|0|0|
+#209J8J0RL|Big Steppa|2|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|3|18|0|0|0|
+#GV80Y9L0Y|studkiller|4|18|0|0|0|
+#L9JGLLYQ|Mason|5|18|0|0|0|
+#RQCJR8JV|SurgeGold|6|17|0|0|0|
+#Q8JRG00PP|Dubnation|7|17|0|0|0|
+#GV088PV02|roham|8|17|0|0|0|
+#PGLV2YQC|Kizaru|9|17|0|0|0|
+#QGGUGUQ98|Clasher JD|10|17|0|0|0|
+#8PR2Q2CJP|Ryan.|11|17|0|0|0|
+#GRRYCUJP8|crimpo|12|17|0|0|0|
+#2PLCQ0RCL|josh|13|16|0|0|0|
+#YVCJC0VCQ|Marrow|14|16|0|0|0|
+#2J9GYQRYC|Jac|15|16|0|0|0|
+#LV29URQLP|tiger king|16|16|0|0|0|
+#22RQ0QRRL|FIGHTER|17|16|0|0|0|
+#YGQLQ0202|Ollie|18|16|0|0|0|
+#9QRRRQQG9|perfectguy10104|19|16|0|0|0|
+#QR8LP8LUL|jukes\md|20|16|0|0|0|
+#GJ20RJ8RP|arius67'|21|16|0|0|0|
+#GJLRURGC2|Cole|22|16|0|0|0|
+#PYC8PLU8|#AgentKush007|23|16|0|0|0|
+#QLYP90RPV|Ste|24|15|0|0|0|
+#Y2G8CC09Q|jash|25|15|0|0|0|
+""", True),
+
 ("1213030344","12/13/26","Nagora-NAGATO☘️","25v25","""
 #QL8CV0P0|gen|1|19|2|6|4|15:3:1:17,16:3:3:16
 #209J8J0RL|Big Steppa|2|18|2|5|5|4:3:3:18,5:2:2:17
