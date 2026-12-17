@@ -15,7 +15,7 @@ PLAYER_TH = {
     "stage6yo": 18, "wato": 16, "drybonez": 16,
     "Americanpatriot": 16, "Big Steppa": 18, "SwiftyKinja": 18, "stage5yo": 17, "DE1": 16,
     "crimpo": 17, "Cole": 16, "studkiller": 18, "rour": 14, "MiniPekka": 17,
-    "Kizaru": 17, "Jac": 16, "Halid #1": 15, "SurgeGold": 17, "Loading…": 14,
+    "Kizaru": 17, "Jac": 16, "Halid #1": 15, "SurgeGold": 18, "Loading…": 14,
     "Sumairu": 15, "Pam from HR": 15, "louis": 14, "imnotstraight10": 14,
     "the beast": 14, "seth": 14,
     "arius67'": 16, "Marrow": 16, "⚡️LSWreckless⚡️": 14, "Ste": 15, "uhlisuh": 13,
@@ -119,7 +119,7 @@ PLAYER_TH = {
     "jukes\md": 16,
     "BLUEJAYS™": 18,
     "hacker123": 18,
-    "SWAG-YOLO": 18,
+    "SWAG-YOLO": 19,
     "Robin2hood": 16,
     "cracker snacker": 19,
     "Dowletyar. 06": 15,
@@ -319,21 +319,21 @@ WAR_END_ISO = "2026-12-18T02:53:27Z"
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
 ("1217025327","12/17/26","jogja comunity","25v25","""
-#QL8CV0P0|gen|1|19|0|0|0|
+#QL8CV0P0|gen|1|19|2|6|0|1:3:0:19,2:3:0:19
 #G0VGRUCC|SwiftyKinja|2|18|0|0|0|
 #209J8J0RL|Big Steppa|3|18|2|6|6|20:3:3:15,22:3:3:16
 #UYLPYCPR|THÒR|4|18|1|3|3|3:3:3:18
 #GV80Y9L0Y|studkiller|5|18|0|0|0|
-#L9JGLLYQ|Mason|6|18|0|0|0|
+#L9JGLLYQ|Mason|6|18|2|5|0|1:2:0:19,2:3:0:19
 #99P9VPUY|SWAG-YOLO|7|18|2|6|6|6:3:3:18,5:3:3:18
 #RQCJR8JV|SurgeGold|8|17|0|0|0|
 #Q8JRG00PP|Dubnation|9|17|2|6|6|2:3:3:19,7:3:3:17
 #GV088PV02|roham|10|17|2|6|6|17:3:3:16,18:3:3:16
-#PGLV2YQC|Kizaru|11|17|1|3|3|4:3:3:18
+#PGLV2YQC|Kizaru|11|17|2|6|3|4:3:3:18,11:3:0:17
 #QGGUGUQ98|Clasher JD|12|17|2|6|6|12:3:3:17,9:3:3:18
 #8PR2Q2CJP|Ryan.|13|17|0|0|0|
 #GRRYCUJP8|crimpo|14|17|2|6|6|21:3:3:15,23:3:3:16
-#2PLCQ0RCL|josh|15|16|0|0|0|
+#2PLCQ0RCL|josh|15|16|2|3|0|1:1:0:19,2:2:0:19
 #YVCJC0VCQ|Marrow|16|16|2|6|3|16:3:3:16,13:3:0:17
 #22RQ0QRRL|FIGHTER|17|16|2|6|6|10:3:3:17,11:3:3:17
 #LV29URQLP|tiger king|18|16|2|6|6|24:3:3:16,25:3:3:16
