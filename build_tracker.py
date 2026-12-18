@@ -314,7 +314,7 @@ PLAYER_TAGS = {
 # War end time (ISO 8601 UTC) — set by update_tracker.py when a war is active.
 # JS uses this to display the smart-capture end time as "Next update" instead of next cron slot.
 # Cleared by update_tracker.py when war ends or no war is active.
-WAR_END_ISO = "2026-12-18T02:53:27Z"
+WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
@@ -344,7 +344,7 @@ WAR_BLOCKS = [
 #GJLRURGC2|Cole|23|16|2|6|4|8:3:1:17,19:3:3:15
 #PYC8PLU8|#AgentKush007|24|16|2|6|6|13:3:3:17,1:3:3:19
 #QLYP90RPV|Ste|25|15|0|0|0|
-""", True),
+"""),
 
 ("1215032250","12/15/26","•Immortal•","25v25","""
 #QL8CV0P0|gen|1|19|2|5|5|1:3:3:19,2:2:2:19
@@ -7640,6 +7640,7 @@ WAR_BLOCKS = [
 
 # ── Win/Loss/Draw results keyed by war ID ──
 RESULTS = {
+    "1217025327": "W",
     "1215032250": "D",
     "1213030344": "D",
     "1211003424": "W",
