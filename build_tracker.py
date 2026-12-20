@@ -139,7 +139,7 @@ PLAYER_TH = {
     "*iaN*": 17,
     "wana": 16,
     "FIGHTER": 16,
-    "-13lackHawk-": 13,
+    "-13lackHawk-": 14,
     "St.Markus": 17,
     "fL4mE": 15,
     "silent killer": 12,
