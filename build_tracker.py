@@ -289,6 +289,7 @@ PLAYER_TAGS = {
     "#QU9J0RYY8": "Tupac",
     "#QUJLUR02G": "UNSTOPPABLE ADI",
     "#QUQ0RUG29": "rinz",
+    "#QURVQ2YGC": "Printemps",
     "#QY99LUG8Q": "Masterp;)",
     "#QYLP02CJ0": "Hoosierdaddy",
     "#QYQU2JYYC": "MR. ASURAN YT",
@@ -302,6 +303,7 @@ PLAYER_TAGS = {
     "#R9QJ8YC8Q": "donation bot DE",
     "#RPL0LQCR": "crispyscool",
     "#RQCJR8JV": "SurgeGold",
+    "#U80CVQPU": "William",
     "#UCP22QCU": "Jaier_Kid",
     "#UYLPYCPR": "THÒR",
     "#V2CC2RRP": "-13lackHawk-",
@@ -320,6 +322,39 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
+("1221015913","12/21/26","20,000 Leagues","30v30","""
+#QL8CV0P0|gen|1|19|0|0|0|
+#QURVQ2YGC|Printemps|2|19|0|0|0|
+#209J8J0RL|Big Steppa|3|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|4|18|0|0|0|
+#L9JGLLYQ|Mason|5|18|0|0|0|
+#RQCJR8JV|SurgeGold|6|18|0|0|0|
+#99P9VPUY|SWAG-YOLO|7|19|0|0|0|
+#Q8JRG00PP|Dubnation|8|17|0|0|0|
+#GV088PV02|roham|9|17|0|0|0|
+#PGLV2YQC|Kizaru|10|17|0|0|0|
+#QGGUGUQ98|Clasher JD|11|17|0|0|0|
+#U80CVQPU|William|12|17|0|0|0|
+#GRRYCUJP8|crimpo|13|17|0|0|0|
+#8PR2Q2CJP|Ryan.|14|17|0|0|0|
+#2PLCQ0RCL|josh|15|16|0|0|0|
+#YVCJC0VCQ|Marrow|16|16|0|0|0|
+#2J9GYQRYC|Jac|17|16|0|0|0|
+#22RQ0QRRL|FIGHTER|18|16|0|0|0|
+#YGQLQ0202|Ollie|19|16|0|0|0|
+#LV29URQLP|tiger king|20|16|0|0|0|
+#GR8R0R2P0|MAYKY|21|16|0|0|0|
+#QR8LP8LUL|jukes\md|22|16|0|0|0|
+#GJ92CG9VL|Mr.Joshi|23|16|0|0|0|
+#GJ20RJ8RP|arius67'|24|16|0|0|0|
+#GJLRURGC2|Cole|25|16|0|0|0|
+#PYC8PLU8|#AgentKush007|26|16|0|0|0|
+#QLYP90RPV|Ste|27|15|0|0|0|
+#GRGGPPQ8J|Pam from HR|28|15|0|0|0|
+#Y2G8CC09Q|jash|29|15|0|0|0|
+#V2CC2RRP|-13lackHawk-|30|13|0|0|0|
+""", True),
+
 ("1219024610","12/19/26","✴WAR WARRIOR✴","30v30","""
 #QL8CV0P0|gen|1|19|2|6|6|1:3:3:19,2:3:3:18
 #209J8J0RL|Big Steppa|2|18|2|6|0|1:3:0:19,2:3:0:18
