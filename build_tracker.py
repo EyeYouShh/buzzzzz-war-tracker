@@ -127,7 +127,7 @@ PLAYER_TH = {
     "eldude49": 16,
     "crispyscool": 15,
     "Clasher JD": 17,
-    "#AgentKush007": 16,
+    "#AgentKush007": 17,
     "perfectguy10104": 16,
     "Masterp;)": 19,
     "slogo": 15,
@@ -352,8 +352,8 @@ WAR_BLOCKS = [
 #PYC8PLU8|#AgentKush007|26|16|2|4|3|10:3:3:17,2:1:0:19
 #QLYP90RPV|Ste|27|15|0|0|0|
 #GRGGPPQ8J|Pam from HR|28|15|0|0|0|
-#Y2G8CC09Q|jash|29|15|0|0|0|
-#V2CC2RRP|-13lackHawk-|30|14|0|0|0|
+#Y2G8CC09Q|jash|29|15|1|3|3|28:3:3:15
+#V2CC2RRP|-13lackHawk-|30|14|2|5|5|29:3:3:11,27:2:2:15
 """, True),
 
 ("1219024610","12/19/26","✴WAR WARRIOR✴","30v30","""
