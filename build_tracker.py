@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/19/26 — 45 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/21/26 — 46 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","FrostosaurusRex","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -173,6 +173,7 @@ PLAYER_TH = {
     "adran": 16,
     "Printemps": 19,
     "William": 17,
+    "FrostosaurusRex": 17,
 }
 # In-game order (tiebreaker within same TH — matches the order user sees in-game)
 _CS_ORDER = [
@@ -323,28 +324,28 @@ WAR_END_ISO = "2026-12-22T01:59:13Z"
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
 ("1221015913","12/21/26","20,000 Leagues","30v30","""
-#QL8CV0P0|gen|1|19|0|0|0|
+#QL8CV0P0|gen|1|19|2|6|3|1:3:1:19,2:3:2:19
 #QURVQ2YGC|Printemps|2|19|0|0|0|
 #209J8J0RL|Big Steppa|3|18|2|4|4|3:3:3:18,2:1:1:19
-#G0VGRUCC|SwiftyKinja|4|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|4|18|2|6|6|4:3:3:18,5:3:3:18
 #L9JGLLYQ|Mason|5|18|1|2|2|1:2:2:19
 #RQCJR8JV|SurgeGold|6|18|0|0|0|
 #99P9VPUY|SWAG-YOLO|7|19|0|0|0|
-#Q8JRG00PP|Dubnation|8|17|1|2|0|1:2:0:19
-#GV088PV02|roham|9|17|0|0|0|
+#Q8JRG00PP|Dubnation|8|17|2|5|3|1:2:0:19,8:3:3:18
+#GV088PV02|roham|9|17|2|6|6|19:3:3:16,20:3:3:16
 #PGLV2YQC|Kizaru|10|17|0|0|0|
-#QGGUGUQ98|Clasher JD|11|17|0|0|0|
+#QGGUGUQ98|Clasher JD|11|17|2|6|6|11:3:3:17,9:3:3:18
 #U80CVQPU|William|12|17|0|0|0|
 #GRRYCUJP8|crimpo|13|17|0|0|0|
 #8PR2Q2CJP|Ryan.|14|17|2|6|6|15:3:3:17,14:3:3:17
-#2PLCQ0RCL|josh|15|16|0|0|0|
+#2PLCQ0RCL|josh|15|16|2|5|5|17:2:2:16,18:3:3:16
 #YVCJC0VCQ|Marrow|16|16|0|0|0|
 #2J9GYQRYC|Jac|17|16|0|0|0|
 #22RQ0QRRL|FIGHTER|18|16|0|0|0|
 #YGQLQ0202|Ollie|19|16|0|0|0|
-#LV29URQLP|tiger king|20|16|0|0|0|
+#LV29URQLP|tiger king|20|16|2|6|6|12:3:3:17,16:3:3:17
 #GR8R0R2P0|MAYKY|21|16|0|0|0|
-#QR8LP8LUL|jukes\md|22|16|0|0|0|
+#QR8LP8LUL|jukes\md|22|16|2|6|6|13:3:3:17,30:3:3:10
 #GJ92CG9VL|Mr.Joshi|23|16|0|0|0|
 #GJ20RJ8RP|arius67'|24|16|0|0|0|
 #GJLRURGC2|Cole|25|16|0|0|0|
