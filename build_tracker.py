@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/21/26 — 46 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","FrostosaurusRex","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/22/26 — 45 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Masterp;)","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -323,6 +323,39 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
+("1223015446","12/23/26","PHANTOM TROUPE","30v30","""
+#QL8CV0P0|gen|1|19|0|0|0|
+#QURVQ2YGC|Printemps|2|19|0|0|0|
+#99P9VPUY|SWAG-YOLO|3|19|0|0|0|
+#209J8J0RL|Big Steppa|4|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|5|18|0|0|0|
+#UYLPYCPR|THÒR|6|18|0|0|0|
+#L9JGLLYQ|Mason|7|18|0|0|0|
+#RQCJR8JV|SurgeGold|8|18|0|0|0|
+#Q8JRG00PP|Dubnation|9|17|0|0|0|
+#QPLCGG9CR|St.Markus|10|17|0|0|0|
+#GV088PV02|roham|11|17|0|0|0|
+#PGLV2YQC|Kizaru|12|17|0|0|0|
+#8PR2Q2CJP|Ryan.|13|17|0|0|0|
+#U80CVQPU|William|14|17|0|0|0|
+#QGGUGUQ98|Clasher JD|15|17|0|0|0|
+#GRRYCUJP8|crimpo|16|17|0|0|0|
+#PYC8PLU8|#AgentKush007|17|17|0|0|0|
+#2PLCQ0RCL|josh|18|16|0|0|0|
+#YVCJC0VCQ|Marrow|19|16|0|0|0|
+#9QRRRQQG9|perfectguy10104|20|16|0|0|0|
+#LV29URQLP|tiger king|21|16|0|0|0|
+#22RQ0QRRL|FIGHTER|22|16|0|0|0|
+#QR8LP8LUL|jukes\md|23|16|0|0|0|
+#GJ20RJ8RP|arius67'|24|16|0|0|0|
+#GR8R0R2P0|MAYKY|25|16|0|0|0|
+#GJLRURGC2|Cole|26|16|0|0|0|
+#QLYP90RPV|Ste|27|15|0|0|0|
+#GRGGPPQ8J|Pam from HR|28|15|0|0|0|
+#Y2G8CC09Q|jash|29|15|0|0|0|
+#V2CC2RRP|-13lackHawk-|30|14|0|0|0|
+""", True),
+
 ("1221015913","12/21/26","20,000 Leagues","30v30","""
 #QL8CV0P0|gen|1|19|2|6|3|1:3:1:19,2:3:2:19
 #QURVQ2YGC|Printemps|2|19|2|2|0|4:1:0:18,5:1:0:18
