@@ -319,7 +319,7 @@ PLAYER_TAGS = {
 # War end time (ISO 8601 UTC) — set by update_tracker.py when a war is active.
 # JS uses this to display the smart-capture end time as "Next update" instead of next cron slot.
 # Cleared by update_tracker.py when war ends or no war is active.
-WAR_END_ISO = ""
+WAR_END_ISO = "2026-12-24T01:54:46Z"
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
@@ -328,28 +328,28 @@ WAR_BLOCKS = [
 #QURVQ2YGC|Printemps|2|19|0|0|0|
 #99P9VPUY|SWAG-YOLO|3|19|0|0|0|
 #209J8J0RL|Big Steppa|4|18|0|0|0|
-#G0VGRUCC|SwiftyKinja|5|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|5|18|2|6|6|4:3:3:18,5:3:3:18
 #UYLPYCPR|THÒR|6|18|0|0|0|
 #L9JGLLYQ|Mason|7|18|0|0|0|
 #RQCJR8JV|SurgeGold|8|18|0|0|0|
-#Q8JRG00PP|Dubnation|9|17|0|0|0|
-#QPLCGG9CR|St.Markus|10|17|0|0|0|
+#Q8JRG00PP|Dubnation|9|17|2|6|6|8:3:3:17,7:3:3:17
+#QPLCGG9CR|St.Markus|10|17|1|3|3|14:3:3:17
 #GV088PV02|roham|11|17|0|0|0|
-#PGLV2YQC|Kizaru|12|17|0|0|0|
-#8PR2Q2CJP|Ryan.|13|17|0|0|0|
-#U80CVQPU|William|14|17|0|0|0|
+#PGLV2YQC|Kizaru|12|17|1|3|3|12:3:3:17
+#8PR2Q2CJP|Ryan.|13|17|2|6|6|11:3:3:17,9:3:3:17
+#U80CVQPU|William|14|17|2|6|6|13:3:3:18,10:3:3:17
 #QGGUGUQ98|Clasher JD|15|17|0|0|0|
 #GRRYCUJP8|crimpo|16|17|0|0|0|
-#PYC8PLU8|#AgentKush007|17|17|0|0|0|
+#PYC8PLU8|#AgentKush007|17|17|2|4|4|6:3:3:17,1:1:1:19
 #2PLCQ0RCL|josh|18|16|0|0|0|
 #YVCJC0VCQ|Marrow|19|16|0|0|0|
-#9QRRRQQG9|perfectguy10104|20|16|0|0|0|
+#9QRRRQQG9|perfectguy10104|20|16|1|3|3|20:3:3:16
 #LV29URQLP|tiger king|21|16|0|0|0|
-#22RQ0QRRL|FIGHTER|22|16|0|0|0|
+#22RQ0QRRL|FIGHTER|22|16|1|3|3|19:3:3:16
 #QR8LP8LUL|jukes\md|23|16|0|0|0|
 #GJ20RJ8RP|arius67'|24|16|0|0|0|
 #GR8R0R2P0|MAYKY|25|16|0|0|0|
-#GJLRURGC2|Cole|26|16|0|0|0|
+#GJLRURGC2|Cole|26|16|2|6|6|15:3:3:17,16:3:3:16
 #QLYP90RPV|Ste|27|15|0|0|0|
 #GRGGPPQ8J|Pam from HR|28|15|0|0|0|
 #Y2G8CC09Q|jash|29|15|0|0|0|
