@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/22/26 — 44 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/24/26 — 45 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -174,6 +174,7 @@ PLAYER_TH = {
     "Printemps": 19,
     "William": 17,
     "FrostosaurusRex": 17,
+    "hole": 19,
 }
 # In-game order (tiebreaker within same TH — matches the order user sees in-game)
 _CS_ORDER = [
@@ -240,6 +241,7 @@ PLAYER_TAGS = {
     "#GPLUYRQ9J": "filet minion",
     "#GQJUGLQRQ": "stage6yo",
     "#GQU082R20": "Pratham",
+    "#GQVVJUJPR": "hole",
     "#GR8R0R2P0": "MAYKY",
     "#GRCQGPVGC": "BODYITTHEN!",
     "#GRGGPPQ8J": "Pam from HR",
@@ -323,6 +325,34 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
+("1225042007","12/25/26","WE THE INDIANS","25v25","""
+#QL8CV0P0|gen|1|19|0|0|0|
+#GQVVJUJPR|hole|2|19|0|0|0|
+#99P9VPUY|SWAG-YOLO|3|19|0|0|0|
+#209J8J0RL|Big Steppa|4|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|5|18|0|0|0|
+#L9JGLLYQ|Mason|6|18|0|0|0|
+#GV80Y9L0Y|studkiller|7|18|0|0|0|
+#RQCJR8JV|SurgeGold|8|18|0|0|0|
+#QPLCGG9CR|St.Markus|9|17|0|0|0|
+#Q8JRG00PP|Dubnation|10|17|0|0|0|
+#GV088PV02|roham|11|17|0|0|0|
+#8PR2Q2CJP|Ryan.|12|17|0|0|0|
+#U80CVQPU|William|13|17|0|0|0|
+#QGGUGUQ98|Clasher JD|14|17|0|0|0|
+#GRRYCUJP8|crimpo|15|17|0|0|0|
+#PYC8PLU8|#AgentKush007|16|17|0|0|0|
+#2PLCQ0RCL|josh|17|16|0|0|0|
+#YVCJC0VCQ|Marrow|18|16|0|0|0|
+#9QRRRQQG9|perfectguy10104|19|16|0|0|0|
+#22RQ0QRRL|FIGHTER|20|16|0|0|0|
+#QR8LP8LUL|jukes\md|21|16|0|0|0|
+#GJ20RJ8RP|arius67'|22|16|0|0|0|
+#GJLRURGC2|Cole|23|16|0|0|0|
+#QLYP90RPV|Ste|24|15|0|0|0|
+#GRGGPPQ8J|Pam from HR|25|15|0|0|0|
+""", True),
+
 ("1223015446","12/23/26","PHANTOM TROUPE","30v30","""
 #QL8CV0P0|gen|1|19|2|6|1|1:3:1:19,2:3:0:19
 #QURVQ2YGC|Printemps|2|19|2|5|0|20:2:0:16,23:3:0:15
