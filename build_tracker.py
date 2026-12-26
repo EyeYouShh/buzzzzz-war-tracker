@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/24/26 — 46 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","FrostosaurusRex","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/26/26 — 47 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","FrostosaurusRex","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king","•KAILAN•"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -331,7 +331,7 @@ WAR_BLOCKS = [
 #99P9VPUY|SWAG-YOLO|3|19|2|4|0|1:3:0:19,2:1:0:19
 #209J8J0RL|Big Steppa|4|18|0|0|0|
 #G0VGRUCC|SwiftyKinja|5|18|2|6|6|5:3:3:18,4:3:3:19
-#L9JGLLYQ|Mason|6|18|0|0|0|
+#L9JGLLYQ|Mason|6|18|2|5|0|1:2:0:19,2:3:0:19
 #GV80Y9L0Y|studkiller|7|18|2|6|6|7:3:3:17,22:3:3:16
 #RQCJR8JV|SurgeGold|8|18|0|0|0|
 #QPLCGG9CR|St.Markus|9|17|2|5|0|4:2:0:19,9:3:0:17
