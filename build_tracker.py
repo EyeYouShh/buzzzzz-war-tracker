@@ -138,7 +138,7 @@ PLAYER_TH = {
     "Llord_Iyke": 16,
     "*iaN*": 17,
     "wana": 16,
-    "FIGHTER": 16,
+    "FIGHTER": 17,
     "-13lackHawk-": 14,
     "St.Markus": 17,
     "fL4mE": 15,
@@ -330,7 +330,7 @@ WAR_BLOCKS = [
 #99P9VPUY|SWAG-YOLO|2|19|2|6|4|2:3:3:19,9:3:1:18
 #209J8J0RL|Big Steppa|3|18|2|6|6|1:3:3:19,3:3:3:19
 #G0VGRUCC|SwiftyKinja|4|18|0|0|0|
-#UYLPYCPR|THÒR|5|18|0|0|0|
+#UYLPYCPR|THÒR|5|18|2|6|6|16:3:3:16,17:3:3:16
 #L9JGLLYQ|Mason|6|18|0|0|0|
 #GV80Y9L0Y|studkiller|7|18|2|6|6|6:3:3:18,8:3:3:18
 #RQCJR8JV|SurgeGold|8|18|0|0|0|
@@ -342,7 +342,7 @@ WAR_BLOCKS = [
 #QGGUGUQ98|Clasher JD|14|17|2|5|5|11:3:3:17,13:2:2:17
 #GRRYCUJP8|crimpo|15|17|2|6|4|13:3:1:17,15:3:3:18
 #YVCJC0VCQ|Marrow|16|16|0|0|0|
-#9QRRRQQG9|perfectguy10104|17|16|0|0|0|
+#9QRRRQQG9|perfectguy10104|17|16|1|3|3|18:3:3:16
 #22RQ0QRRL|FIGHTER|18|16|2|6|6|10:3:3:17,7:3:3:18
 #GJ20RJ8RP|arius67'|19|16|0|0|0|
 #GJLRURGC2|Cole|20|16|0|0|0|
