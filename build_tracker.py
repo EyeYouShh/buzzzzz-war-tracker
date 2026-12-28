@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/27/26 — 45 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/28/26 — 46 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","Vein Rockstar","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -175,6 +175,7 @@ PLAYER_TH = {
     "William": 17,
     "FrostosaurusRex": 17,
     "hole": 19,
+    "Vein Rockstar": 19,
 }
 # In-game order (tiebreaker within same TH — matches the order user sees in-game)
 _CS_ORDER = [
@@ -321,7 +322,7 @@ PLAYER_TAGS = {
 # War end time (ISO 8601 UTC) — set by update_tracker.py when a war is active.
 # JS uses this to display the smart-capture end time as "Next update" instead of next cron slot.
 # Cleared by update_tracker.py when war ends or no war is active.
-WAR_END_ISO = "2026-12-28T05:27:51Z"
+WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
@@ -333,7 +334,7 @@ WAR_BLOCKS = [
 #UYLPYCPR|THÒR|5|18|2|6|6|16:3:3:16,17:3:3:16
 #L9JGLLYQ|Mason|6|18|2|5|0|1:2:0:19,2:3:0:19
 #GV80Y9L0Y|studkiller|7|18|2|6|6|6:3:3:18,8:3:3:18
-#RQCJR8JV|SurgeGold|8|18|1|3|0|1:3:0:19
+#RQCJR8JV|SurgeGold|8|18|2|6|0|1:3:0:19,2:3:0:19
 #QPLCGG9CR|St.Markus|9|17|2|5|0|9:3:0:18,1:2:0:19
 #Q8JRG00PP|Dubnation|10|17|2|5|2|9:2:2:18,1:3:0:19
 #GV088PV02|roham|11|17|2|6|6|4:3:3:18,5:3:3:18
@@ -346,7 +347,7 @@ WAR_BLOCKS = [
 #22RQ0QRRL|FIGHTER|18|16|2|6|6|10:3:3:17,7:3:3:18
 #GJ20RJ8RP|arius67'|19|16|2|6|6|19:3:3:17,20:3:3:15
 #GJLRURGC2|Cole|20|16|2|4|0|2:2:0:19,4:2:0:18
-""", True),
+"""),
 
 ("1225042007","12/25/26","WE THE INDIANS","25v25","""
 #QL8CV0P0|gen|1|19|2|6|6|1:3:3:19,2:3:3:19
@@ -7797,6 +7798,7 @@ WAR_BLOCKS = [
 
 # ── Win/Loss/Draw results keyed by war ID ──
 RESULTS = {
+    "1227052751": "W",
     "1225042007": "D",
     "1223015446": "D",
     "1221015913": "D",
