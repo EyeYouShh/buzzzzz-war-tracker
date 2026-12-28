@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/28/26 — 46 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","Vein Rockstar","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/28/26 — 45 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BARSA","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","MAYKY","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -172,7 +172,7 @@ PLAYER_TH = {
     "Kenoe": 16,
     "adran": 16,
     "Printemps": 19,
-    "William": 17,
+    "William": 18,
     "FrostosaurusRex": 17,
     "hole": 19,
     "Vein Rockstar": 19,
@@ -326,6 +326,29 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
+("1229043807","12/29/26","BB GUARDIANS","20v20","""
+#QL8CV0P0|gen|1|19|0|0|0|
+#GQVVJUJPR|hole|2|19|0|0|0|
+#99P9VPUY|SWAG-YOLO|3|19|0|0|0|
+#209J8J0RL|Big Steppa|4|18|0|0|0|
+#G0VGRUCC|SwiftyKinja|5|18|0|0|0|
+#L9JGLLYQ|Mason|6|18|0|0|0|
+#GV80Y9L0Y|studkiller|7|18|0|0|0|
+#RQCJR8JV|SurgeGold|8|18|0|0|0|
+#U80CVQPU|William|9|18|0|0|0|
+#Q8JRG00PP|Dubnation|10|17|0|0|0|
+#QPLCGG9CR|St.Markus|11|17|0|0|0|
+#GV088PV02|roham|12|17|0|0|0|
+#8PR2Q2CJP|Ryan.|13|17|0|0|0|
+#GRRYCUJP8|crimpo|14|17|0|0|0|
+#YVCJC0VCQ|Marrow|15|16|0|0|0|
+#22RQ0QRRL|FIGHTER|16|17|0|0|0|
+#QR8LP8LUL|jukes\md|17|16|0|0|0|
+#GRGGPPQ8J|Pam from HR|18|15|0|0|0|
+#P9JPJ80CG|Aye|19|15|0|0|0|
+#V2CC2RRP|-13lackHawk-|20|14|0|0|0|
+""", True),
+
 ("1227052751","12/27/26","The Knights","20v20","""
 #QL8CV0P0|gen|1|19|2|6|0|1:3:0:19,2:3:0:19
 #99P9VPUY|SWAG-YOLO|2|19|2|6|4|2:3:3:19,9:3:1:18
