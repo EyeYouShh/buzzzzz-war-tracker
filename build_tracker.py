@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/29/26 — 43 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","SwiftyKinja","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/29/26 — 42 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -344,7 +344,7 @@ WAR_BLOCKS = [
 #YVCJC0VCQ|Marrow|15|17|0|0|0|
 #22RQ0QRRL|FIGHTER|16|17|2|6|6|6:3:3:18,5:3:3:18
 #QR8LP8LUL|jukes\md|17|16|0|0|0|
-#GRGGPPQ8J|Pam from HR|18|15|0|0|0|
+#GRGGPPQ8J|Pam from HR|18|15|2|6|0|20:3:0:15,19:3:0:15
 #P9JPJ80CG|Aye|19|15|0|0|0|
 #V2CC2RRP|-13lackHawk-|20|14|2|5|5|20:3:3:15,19:2:2:15
 """, True),
