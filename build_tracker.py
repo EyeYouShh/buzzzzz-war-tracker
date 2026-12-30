@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/29/26 — 42 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","Big Steppa","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 12/30/26 — 43 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","Big Steppa","Chestnut","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -176,6 +176,7 @@ PLAYER_TH = {
     "FrostosaurusRex": 17,
     "hole": 19,
     "Vein Rockstar": 19,
+    "Chestnut": 17,
 }
 # In-game order (tiebreaker within same TH — matches the order user sees in-game)
 _CS_ORDER = [
@@ -322,7 +323,7 @@ PLAYER_TAGS = {
 # War end time (ISO 8601 UTC) — set by update_tracker.py when a war is active.
 # JS uses this to display the smart-capture end time as "Next update" instead of next cron slot.
 # Cleared by update_tracker.py when war ends or no war is active.
-WAR_END_ISO = "2026-12-30T04:38:07Z"
+WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
@@ -334,20 +335,20 @@ WAR_BLOCKS = [
 #G0VGRUCC|SwiftyKinja|5|18|2|6|4|18:3:3:16,19:3:1:15
 #L9JGLLYQ|Mason|6|18|2|3|0|1:1:0:19,2:2:0:19
 #GV80Y9L0Y|studkiller|7|18|2|6|6|8:3:3:18,7:3:3:18
-#RQCJR8JV|SurgeGold|8|18|0|0|0|
+#RQCJR8JV|SurgeGold|8|18|2|6|0|1:3:0:19,2:3:0:19
 #U80CVQPU|William|9|18|2|6|6|14:3:3:17,15:3:3:17
 #Q8JRG00PP|Dubnation|10|17|2|6|6|1:3:3:19,3:3:3:19
 #QPLCGG9CR|St.Markus|11|17|2|5|3|9:3:3:17,1:2:0:19
 #GV088PV02|roham|12|17|2|6|6|13:3:3:17,10:3:3:17
 #8PR2Q2CJP|Ryan.|13|17|2|6|6|11:3:3:17,12:3:3:17
 #GRRYCUJP8|crimpo|14|17|2|6|6|16:3:3:16,17:3:3:16
-#YVCJC0VCQ|Marrow|15|17|0|0|0|
+#YVCJC0VCQ|Marrow|15|17|2|5|0|20:3:0:15,15:2:0:17
 #22RQ0QRRL|FIGHTER|16|17|2|6|6|6:3:3:18,5:3:3:18
-#QR8LP8LUL|jukes\md|17|16|0|0|0|
+#QR8LP8LUL|jukes\md|17|16|2|4|0|15:1:0:17,17:3:0:16
 #GRGGPPQ8J|Pam from HR|18|15|2|6|0|20:3:0:15,19:3:0:15
 #P9JPJ80CG|Aye|19|15|0|0|0|
 #V2CC2RRP|-13lackHawk-|20|14|2|5|5|20:3:3:15,19:2:2:15
-""", True),
+"""),
 
 ("1227052751","12/27/26","The Knights","20v20","""
 #QL8CV0P0|gen|1|19|2|6|0|1:3:0:19,2:3:0:19
@@ -7821,6 +7822,7 @@ WAR_BLOCKS = [
 
 # ── Win/Loss/Draw results keyed by war ID ──
 RESULTS = {
+    "1229043807": "D",
     "1227052751": "W",
     "1225042007": "D",
     "1223015446": "D",
