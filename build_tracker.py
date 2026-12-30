@@ -223,6 +223,7 @@ PLAYER_TAGS = {
     "#9Q2VLQL2R": "Tomahawk",
     "#9QRRRQQG9": "perfectguy10104",
     "#9RQURV0UQ": "•KAILAN•",
+    "#9V0QV0JC": "Chestnut",
     "#9V9QUCLJV": "@INSTAGRAM",
     "#CCRL9YRJ": "choiboi601",
     "#CUY9L0UP": "NightCrawler",
@@ -327,6 +328,39 @@ WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
+("1231041122","12/31/26","BURMESE FIGHTER","30v30","""
+#QL8CV0P0|gen|1|19|0|0|0|
+#GQVVJUJPR|hole|2|19|0|0|0|
+#QURVQ2YGC|Printemps|3|19|0|0|0|
+#99P9VPUY|SWAG-YOLO|4|19|0|0|0|
+#209J8J0RL|Big Steppa|5|18|0|0|0|
+#L9JGLLYQ|Mason|6|18|0|0|0|
+#GV80Y9L0Y|studkiller|7|18|0|0|0|
+#RQCJR8JV|SurgeGold|8|18|0|0|0|
+#U80CVQPU|William|9|18|0|0|0|
+#9V0QV0JC|Chestnut|10|17|0|0|0|
+#QPLCGG9CR|St.Markus|11|17|0|0|0|
+#Q8JRG00PP|Dubnation|12|17|0|0|0|
+#GV088PV02|roham|13|17|0|0|0|
+#PGLV2YQC|Kizaru|14|17|0|0|0|
+#8PR2Q2CJP|Ryan.|15|17|0|0|0|
+#2PLCQ0RCL|josh|16|17|0|0|0|
+#GRRYCUJP8|crimpo|17|17|0|0|0|
+#PYC8PLU8|#AgentKush007|18|17|0|0|0|
+#22RQ0QRRL|FIGHTER|19|17|0|0|0|
+#YVCJC0VCQ|Marrow|20|17|0|0|0|
+#YGQLQ0202|Ollie|21|16|0|0|0|
+#QR8LP8LUL|jukes\md|22|16|0|0|0|
+#GJ92CG9VL|Mr.Joshi|23|16|0|0|0|
+#GJ20RJ8RP|arius67'|24|16|0|0|0|
+#GJLRURGC2|Cole|25|16|0|0|0|
+#LV29URQLP|tiger king|26|16|0|0|0|
+#QLYP90RPV|Ste|27|15|0|0|0|
+#GRGGPPQ8J|Pam from HR|28|15|0|0|0|
+#Y2G8CC09Q|jash|29|15|0|0|0|
+#V2CC2RRP|-13lackHawk-|30|14|0|0|0|
+""", True),
+
 ("1229043807","12/29/26","BB GUARDIANS","20v20","""
 #QL8CV0P0|gen|1|19|2|6|6|2:3:3:19,4:3:3:18
 #GQVVJUJPR|hole|2|19|0|0|0|
