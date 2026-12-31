@@ -176,7 +176,7 @@ PLAYER_TH = {
     "FrostosaurusRex": 17,
     "hole": 19,
     "Vein Rockstar": 19,
-    "Chestnut": 17,
+    "Chestnut": 18,
     "➡️R『O『B『I『N⬅️": 17,
 }
 # In-game order (tiebreaker within same TH — matches the order user sees in-game)
@@ -343,23 +343,23 @@ WAR_BLOCKS = [
 #QPLCGG9CR|St.Markus|11|17|2|6|6|11:3:3:17,6:3:3:18
 #Q8JRG00PP|Dubnation|12|17|2|6|6|21:3:3:16,22:3:3:16
 #GV088PV02|roham|13|17|2|6|6|1:3:3:19,13:3:3:17
-#PGLV2YQC|Kizaru|14|17|0|0|0|
+#PGLV2YQC|Kizaru|14|17|2|6|3|14:3:0:17,24:3:3:17
 #8PR2Q2CJP|Ryan.|15|17|2|6|6|10:3:3:17,15:3:3:17
 #2PLCQ0RCL|josh|16|17|2|6|6|16:3:3:17,17:3:3:17
-#GRRYCUJP8|crimpo|17|17|0|0|0|
-#PYC8PLU8|#AgentKush007|18|17|1|3|3|18:3:3:17
+#GRRYCUJP8|crimpo|17|17|2|6|0|1:3:0:19,2:3:0:19
+#PYC8PLU8|#AgentKush007|18|17|2|4|3|18:3:3:17,1:1:0:19
 #22RQ0QRRL|FIGHTER|19|17|2|5|5|2:2:2:19,12:3:3:17
 #YVCJC0VCQ|Marrow|20|17|0|0|0|
 #YGQLQ0202|Ollie|21|16|0|0|0|
 #QR8LP8LUL|jukes\md|22|16|0|0|0|
 #GJ92CG9VL|Mr.Joshi|23|16|0|0|0|
-#GJ20RJ8RP|arius67'|24|16|0|0|0|
-#GJLRURGC2|Cole|25|16|0|0|0|
+#GJ20RJ8RP|arius67'|24|16|2|3|0|1:1:0:19,3:2:0:19
+#GJLRURGC2|Cole|25|16|1|3|3|30:3:3:13
 #LV29URQLP|tiger king|26|16|0|0|0|
-#QLYP90RPV|Ste|27|15|0|0|0|
+#QLYP90RPV|Ste|27|15|2|6|6|23:3:3:16,26:3:3:16
 #GRGGPPQ8J|Pam from HR|28|15|0|0|0|
 #Y2G8CC09Q|jash|29|15|2|6|6|25:3:3:15,28:3:3:15
-#V2CC2RRP|-13lackHawk-|30|14|0|0|0|
+#V2CC2RRP|-13lackHawk-|30|14|2|6|6|27:3:3:13,29:3:3:13
 """, True),
 
 ("1229043807","12/29/26","BB GUARDIANS","20v20","""
