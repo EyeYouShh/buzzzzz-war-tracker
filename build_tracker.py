@@ -325,7 +325,7 @@ PLAYER_TAGS = {
 # War end time (ISO 8601 UTC) — set by update_tracker.py when a war is active.
 # JS uses this to display the smart-capture end time as "Next update" instead of next cron slot.
 # Cleared by update_tracker.py when war ends or no war is active.
-WAR_END_ISO = "2027-01-01T04:11:22Z"
+WAR_END_ISO = ""
 
 # ===== RAW WAR DATA (newest first) =====
 WAR_BLOCKS = [
@@ -334,7 +334,7 @@ WAR_BLOCKS = [
 #GQVVJUJPR|hole|2|19|0|0|0|
 #QURVQ2YGC|Printemps|3|19|2|5|0|2:2:0:19,3:3:0:19
 #99P9VPUY|SWAG-YOLO|4|19|2|6|6|19:3:3:17,20:3:3:16
-#209J8J0RL|Big Steppa|5|18|0|0|0|
+#209J8J0RL|Big Steppa|5|18|2|6|0|1:3:0:19,2:3:0:19
 #L9JGLLYQ|Mason|6|18|2|6|4|2:3:1:19,3:3:3:19
 #GV80Y9L0Y|studkiller|7|18|2|4|0|1:2:0:19,2:2:0:19
 #RQCJR8JV|SurgeGold|8|18|0|0|0|
@@ -360,7 +360,7 @@ WAR_BLOCKS = [
 #GRGGPPQ8J|Pam from HR|28|15|2|6|0|30:3:0:13,26:3:0:16
 #Y2G8CC09Q|jash|29|15|2|6|6|25:3:3:15,28:3:3:15
 #V2CC2RRP|-13lackHawk-|30|14|2|6|6|27:3:3:13,29:3:3:13
-""", True),
+"""),
 
 ("1229043807","12/29/26","BB GUARDIANS","20v20","""
 #QL8CV0P0|gen|1|19|2|6|6|2:3:3:19,4:3:3:18
@@ -7857,6 +7857,7 @@ WAR_BLOCKS = [
 
 # ── Win/Loss/Draw results keyed by war ID ──
 RESULTS = {
+    "1231041122": "D",
     "1229043807": "D",
     "1227052751": "W",
     "1225042007": "D",
