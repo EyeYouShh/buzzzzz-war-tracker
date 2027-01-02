@@ -3,8 +3,8 @@ from datetime import datetime, timedelta
 
 # ===== ACTIVE MEMBERS (current roster) =====
 ACTIVE = {
-    # Auto-updated 12/30/26 — 43 members
-    "#AgentKush007","*iaN*","-13lackHawk-","Aye","Big Steppa","Chestnut","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
+    # Auto-updated 1/2/27 — 44 members
+    "#AgentKush007","*iaN*","-13lackHawk-","Aye","BEAST","Big Steppa","Chestnut","Clasher JD","Cole","DE1","Dubnation","F16","FIGHTER","Jac","Kizaru","Marrow","Mason","Mr.Joshi","Ollie","Pam from HR","Printemps","Ryan.","SWAG-YOLO","SWAGMUFFIN90","Slime","St.Markus","Ste","SurgeGold","THÒR","Tupac","William","arius67'","crimpo","gen","hole","jash","josh","jukes\md","mothgilf1","perfectguy10104","roham","stage6yo","studkiller","tiger king"
 }
 
 # ===== PLAYER TH LEVELS (from ClashSpot, in ClashSpot display order) =====
@@ -178,6 +178,7 @@ PLAYER_TH = {
     "Vein Rockstar": 19,
     "Chestnut": 18,
     "➡️R『O『B『I『N⬅️": 17,
+    "BEAST": 17,
 }
 # In-game order (tiebreaker within same TH — matches the order user sees in-game)
 _CS_ORDER = [
