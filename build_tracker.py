@@ -69,7 +69,7 @@ PLAYER_TH = {
     "up 2 no good": 16,
     "Let's fight": 16,
     "Anik the great": 17,
-    "tiger king": 16,
+    "tiger king": 17,
     "Jaier_Kid": 16,
     "G.A": 17,
     "fishstick": 17,
